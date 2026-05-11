@@ -2,7 +2,7 @@
 
 ## 一、警告（请先看）
 - 严禁修改 `RestaurantSystem/module1_DishManagement_WJH` 与 `RestaurantSystem/module2_TableAllocation_YZH` 的任何代码。
-- 严禁改动 `node_modules`（你消息里写的是 `mode_modules`，这里按 `node_modules` 执行）。
+- 严禁改动 `node_modules`里面的三个JSON文件。
 - 每位同学只在自己的模块目录下开发，例如：
   - `RestaurantSystem/module3_Reservation`
   - `RestaurantSystem/module4_Ordering`
