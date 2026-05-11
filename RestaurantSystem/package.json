@@ -1,0 +1,21 @@
+{
+  "name": "restaurant-system-lite",
+  "version": "1.0.0",
+  "description": "Lightweight restaurant management system powered by Express and local JSON persistence.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "restaurant",
+    "express",
+    "json-db",
+    "course-design"
+  ],
+  "author": "solo-coder",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

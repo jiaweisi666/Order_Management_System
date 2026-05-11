@@ -1,0 +1,86 @@
+{
+  "dishes": [
+    {
+      "id": "dish_mp0xwrq4wpzp",
+      "name": "鱼香肉丝",
+      "category": "主食",
+      "price": 28,
+      "stock": 30,
+      "status": "上架",
+      "description": "经典中的经典"
+    },
+    {
+      "id": "dish_mp0vr1yu1axi",
+      "name": "香辣鸡排",
+      "category": "小吃",
+      "price": 12,
+      "stock": 20,
+      "status": "上架",
+      "description": "好吃的炸鸡排，又香又甜的"
+    },
+    {
+      "id": "dish_1002",
+      "name": "茄汁意面",
+      "category": "西式",
+      "price": 26,
+      "stock": 12,
+      "status": "上架",
+      "description": "酸甜开胃，适合单人快餐。"
+    }
+  ],
+  "tables": [
+    {
+      "id": "table_01",
+      "label": "A1",
+      "capacity": 4,
+      "state": "idle",
+      "zone": "窗边"
+    },
+    {
+      "id": "table_02",
+      "label": "A2",
+      "capacity": 4,
+      "state": "idle",
+      "zone": "窗边"
+    },
+    {
+      "id": "table_03",
+      "label": "B1",
+      "capacity": 6,
+      "state": "idle",
+      "zone": "大厅"
+    },
+    {
+      "id": "table_04",
+      "label": "B2",
+      "capacity": 2,
+      "state": "idle",
+      "zone": "大厅"
+    },
+    {
+      "id": "table_05",
+      "label": "C1",
+      "capacity": 8,
+      "state": "idle",
+      "zone": "包间"
+    },
+    {
+      "id": "table_06",
+      "label": "C2",
+      "capacity": 8,
+      "state": "idle",
+      "zone": "包间"
+    }
+  ],
+  "signals": {
+    "module3": {
+      "ready": false
+    },
+    "module4": {
+      "ready": false
+    },
+    "module5": {
+      "ready": false
+    }
+  }
+}
